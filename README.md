@@ -3,7 +3,8 @@ Interested in Machine Learning, AI, Data Science and Software Engineering
 
 ## Featured Work
 
-- **Tennis Match Prediction** — End-to-end ML pipeline using 12 years of ATP data, XGBoost, and SHAP 
+- **Tennis Match Prediction** — End-to-end ML pipeline using 12 years of ATP data, XGBoost, and SHAP
+- **Peer Review Desk** — Next.js and PostgreSQL app for reviewer assignment, blinded peer review, and editorial decisions. The full workflow is tested with Playwright. 
 - **Deep Learning Models** — CNN for computer vision, BiGRU for representation learning, and physics-informed regression
 - **CIFAR-10 Image Classifier** — Custom CNN built from scratch in PyTorch, achieving 91% test accuracy
 - **Healthcare Data Analysis** — Relational database design, normalisation, statistical analysis, and predictive modelling
@@ -32,6 +33,13 @@ Interested in Machine Learning, AI, Data Science and Software Engineering
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) 
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+**Web Development & Testing**  
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
 
 ## Connect
 
